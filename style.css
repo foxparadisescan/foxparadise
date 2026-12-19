@@ -1,0 +1,15 @@
+
+/* FOXPARADISE - ESTILO PRINCIPAL */
+
+body {
+    background: linear-gradient(135deg, #101b45, #39205f);
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.capa {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}

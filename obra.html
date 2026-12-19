@@ -1,0 +1,267 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>OFF LIMIT | FoxParadise</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #101b45, #39205f);
+            color: white;
+        }
+
+        header {
+            background: #17133d;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            color: #c9b5ff;
+            margin: 5px;
+        }
+
+        header a {
+            color: #b9a0ff;
+            text-decoration: none;
+        }
+
+        .voltar {
+            display: inline-block;
+            margin-top: 15px;
+            background: #483578;
+            padding: 10px 18px;
+            border-radius: 20px;
+        }
+
+        .conteudo {
+            max-width: 950px;
+            margin: 35px auto;
+            padding: 20px;
+        }
+
+        .obra-principal {
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+            background: #21194a;
+            border: 1px solid #59418e;
+            border-radius: 15px;
+            padding: 25px;
+        }
+
+        .capa {
+            width: 260px;
+            max-width: 100%;
+            height: 360px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .informacoes {
+            flex: 1;
+            min-width: 230px;
+        }
+
+        .informacoes h2 {
+            color: #d1bdff;
+            font-size: 30px;
+            margin-top: 5px;
+        }
+
+        .informacoes p {
+            color: #e0dcf2;
+            line-height: 1.6;
+        }
+
+        .status {
+            display: inline-block;
+            background: #483578;
+            padding: 7px 13px;
+            border-radius: 20px;
+            color: #eee7ff;
+            font-size: 13px;
+        }
+
+        .generos {
+            color: #c9b5ff;
+            font-weight: bold;
+        }
+
+        .sinopse {
+            background: #21194a;
+            border: 1px solid #59418e;
+            border-radius: 15px;
+            padding: 25px;
+            margin-top: 25px;
+        }
+
+        h3 {
+            color: #c9b5ff;
+        }
+
+        .sinopse p {
+            line-height: 1.8;
+            color: #e0dcf2;
+        }
+
+        .capitulos {
+            background: #21194a;
+            border: 1px solid #59418e;
+            border-radius: 15px;
+            padding: 25px;
+            margin-top: 25px;
+        }
+
+        .capitulo {
+            display: block;
+            background: #302461;
+            color: white;
+            text-decoration: none;
+            padding: 15px;
+            border-radius: 9px;
+            margin-top: 12px;
+            transition: 0.3s;
+        }
+
+        .capitulo:hover {
+            background: #59418e;
+        }
+
+        footer {
+            background: #17133d;
+            text-align: center;
+            padding: 25px;
+            margin-top: 40px;
+            color: #d8d2ee;
+        }
+
+        footer a {
+            color: #b9a0ff;
+        }
+
+        @media (max-width: 600px) {
+            .obra-principal {
+                justify-content: center;
+                text-align: center;
+            }
+
+            .capa {
+                width: 100%;
+                max-width: 260px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>FoxParadise 🦊</h1>
+        <p>Um paraíso de histórias 💜</p>
+
+        <a href="index.html" class="voltar">
+            ← Voltar ao início
+        </a>
+    </header>
+
+    <main class="conteudo">
+
+        <section class="obra-principal">
+
+            <img
+                src="./off-limit.jpeg"
+                alt="Capa de OFF LIMIT"
+                class="capa"
+            >
+
+            <div class="informacoes">
+
+                <h2>OFF LIMIT</h2>
+
+                <p><strong>Autora:</strong> Myhrr</p>
+
+                <p class="generos">
+                    Romance • BL • Máfia • Dark Romance
+                </p>
+
+                <span class="status">Em andamento</span>
+
+                <p><strong>Capítulos disponíveis:</strong> 3</p>
+
+            </div>
+
+        </section>
+
+        <section class="sinopse">
+
+            <h3>📖 Sinopse</h3>
+
+            <p>
+                Ivander Hart é o melhor advogado da cidade.
+                Sua reputação é impecável… até que sua obsessão
+                pelo homem do apartamento ao lado o leva à ruína.
+            </p>
+
+            <p>
+                Silas Creed é o oposto dele: uma sombra perigosa
+                do submundo criminoso. Separados por uma única
+                parede e por dezoito meses de mistérios noturnos,
+                o silêncio leva Ivan a quebrar a lei que passou
+                a vida defendendo.
+            </p>
+
+            <p>
+                Flagrado por uma câmera escondida e pressionado
+                contra a parede, o “garoto de ouro” da cidade
+                agora é forçado a entrar em um acordo instável
+                com o homem que ele deveria colocar atrás das grades.
+            </p>
+
+        </section>
+
+        <section class="capitulos">
+
+            <h3>📚 Capítulos</h3>
+
+            <p>Escolha um capítulo para começar a leitura:</p>
+
+            <a href="leitura.html" class="capitulo">
+                Capítulo 01 — Ler agora 📖
+            </a>
+
+            <a href="#" class="capitulo">Capítulo 02 — Em breve</a>
+
+            <a href="#" class="capitulo">Capítulo 03 — Em breve</a>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <h3>FoxParadise 🦊💜</h3>
+
+        <p>Obras feitas de fã para fã, com carinho e respeito por cada história.</p>
+
+        <p>
+            Contato da ADM:
+            <a href="mailto:Foxparadisescan@gmail.com">
+                Foxparadisescan@gmail.com
+            </a>
+        </p>
+
+        <p>Agradecemos pela visita e boa leitura! 💙</p>
+    </footer>
+
+</body>
+</html>

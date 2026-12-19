@@ -1,0 +1,399 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoxParadise 🦊</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #101b45, #39205f);
+            color: white;
+        }
+
+        header {
+            background: #17133d;
+            padding: 22px 15px;
+            text-align: center;
+        }
+
+        .logo {
+            width: 125px;
+            height: 125px;
+            object-fit: contain;
+            border-radius: 50%;
+            display: block;
+            margin: 0 auto 10px;
+        }
+
+        header h1 {
+            color: #b9a0ff;
+            margin: 8px 0;
+            font-size: 32px;
+        }
+
+        header p {
+            color: #d7d0ff;
+            margin: 5px;
+        }
+
+        nav {
+            background: #21194a;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            padding: 16px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #b9a0ff;
+        }
+
+        .banner {
+            text-align: center;
+            padding: 45px 20px;
+            background: linear-gradient(120deg, #30206b, #172b62);
+        }
+
+        .banner h2 {
+            color: #d2c1ff;
+            font-size: 28px;
+        }
+
+        .banner p {
+            color: #eeeaff;
+            line-height: 1.6;
+        }
+
+        .pesquisa {
+            text-align: center;
+            padding: 25px 15px;
+        }
+
+        .pesquisa input {
+            width: 90%;
+            max-width: 450px;
+            padding: 13px;
+            border: 2px solid #8d70d9;
+            border-radius: 25px;
+            outline: none;
+            font-size: 15px;
+        }
+
+        .secao {
+            padding: 25px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .secao h2 {
+            color: #c9b5ff;
+            border-bottom: 2px solid #7656bb;
+            padding-bottom: 10px;
+        }
+
+        .catalogo {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 22px;
+            margin-top: 25px;
+        }
+
+        .obra {
+            background: #21194a;
+            border: 1px solid #59418e;
+            border-radius: 12px;
+            overflow: hidden;
+            transition: 0.3s;
+        }
+
+        .obra:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 18px #00000055;
+        }
+
+        .obra a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .obra img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .obra-info {
+            padding: 15px;
+        }
+
+        .obra-info h3 {
+            color: #d1bdff;
+            margin: 0 0 8px;
+        }
+
+        .obra-info p {
+            color: #d8d2ee;
+            font-size: 14px;
+            margin: 5px 0;
+        }
+
+        .status {
+            display: inline-block;
+            background: #483578;
+            color: #e6dcff;
+            padding: 5px 10px;
+            border-radius: 15px;
+            font-size: 12px;
+            margin-top: 8px;
+        }
+
+        footer {
+            background: #17133d;
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 40px;
+            color: #d8d2ee;
+            line-height: 1.6;
+        }
+
+        footer h3 {
+            color: #c9b5ff;
+        }
+
+        footer a {
+            color: #b9a0ff;
+        }
+
+        @media (max-width: 600px) {
+            .secao {
+                padding: 18px;
+            }
+
+            .banner h2 {
+                font-size: 23px;
+            }
+
+            .logo {
+                width: 105px;
+                height: 105px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+
+        <img
+            src="./foxparadise%20logo.jpg"
+            alt="Mascote FoxParadise"
+            class="logo"
+        >
+
+        <h1>FoxParadise 🦊</h1>
+        <p>Um paraíso de histórias 💜</p>
+
+    </header>
+
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#destaques">Destaques</a>
+        <a href="#catalogo">Catálogo</a>
+        <a href="#atualizacoes">Atualizações</a>
+    </nav>
+
+    <section class="banner" id="inicio">
+        <h2>Bem-vindos à FoxParadise!</h2>
+
+        <p>
+            Encontre suas histórias favoritas e aproveite
+            cada leitura com a gente. 💙
+        </p>
+    </section>
+
+    <div class="pesquisa">
+        <input
+            type="text"
+            id="pesquisa"
+            placeholder="Pesquisar uma obra..."
+        >
+    </div>
+
+    <section class="secao" id="destaques">
+
+        <h2>⭐ Obras em destaque</h2>
+
+        <div class="catalogo">
+
+            <div class="obra">
+                <a href="obra.html">
+
+                    <img
+                        src="./off-limit.jpeg"
+                        alt="Capa de OFF LIMIT"
+                    >
+
+                    <div class="obra-info">
+                        <h3>OFF LIMIT</h3>
+                        <p>Autora: Myhrr</p>
+                        <p>Romance • BL • Máfia</p>
+                        <span class="status">Em andamento</span>
+                    </div>
+
+                </a>
+            </div>
+
+            <div class="obra">
+                <a href="#">
+                    <img
+                        src="https://placehold.co/400x550/21194a/d1bdff?text=Em+breve"
+                        alt="Obra em breve"
+                    >
+
+                    <div class="obra-info">
+                        <h3>Obra 02</h3>
+                        <p>Em breve...</p>
+                        <span class="status">Em breve</span>
+                    </div>
+                </a>
+            </div>
+
+            <div class="obra">
+                <a href="#">
+                    <img
+                        src="https://placehold.co/400x550/21194a/d1bdff?text=Em+breve"
+                        alt="Obra em breve"
+                    >
+
+                    <div class="obra-info">
+                        <h3>Obra 03</h3>
+                        <p>Em breve...</p>
+                        <span class="status">Em breve</span>
+                    </div>
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="secao" id="catalogo">
+
+        <h2>📚 Catálogo</h2>
+
+        <div class="catalogo">
+
+            <div class="obra">
+                <img src="https://placehold.co/400x550/21194a/d1bdff?text=Em+breve" alt="Obra em breve">
+                <div class="obra-info">
+                    <h3>Obra 04</h3>
+                    <p>Em breve...</p>
+                </div>
+            </div>
+
+            <div class="obra">
+                <img src="https://placehold.co/400x550/21194a/d1bdff?text=Em+breve" alt="Obra em breve">
+                <div class="obra-info">
+                    <h3>Obra 05</h3>
+                    <p>Em breve...</p>
+                </div>
+            </div>
+
+            <div class="obra">
+                <img src="https://placehold.co/400x550/21194a/d1bdff?text=Em+breve" alt="Obra em breve">
+                <div class="obra-info">
+                    <h3>Obra 06</h3>
+                    <p>Em breve...</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="secao" id="atualizacoes">
+
+        <h2>🆕 Atualizações</h2>
+
+        <div class="catalogo">
+
+            <div class="obra">
+                <img src="https://placehold.co/400x550/21194a/d1bdff?text=Em+breve" alt="Atualização em breve">
+                <div class="obra-info">
+                    <h3>Obra 07</h3>
+                    <p>Novidades em breve...</p>
+                </div>
+            </div>
+
+            <div class="obra">
+                <img src="https://placehold.co/400x550/21194a/d1bdff?text=Em+breve" alt="Atualização em breve">
+                <div class="obra-info">
+                    <h3>Obra 08</h3>
+                    <p>Novidades em breve...</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+
+        <h3>FoxParadise 🦊💜</h3>
+
+        <p>
+            Obras feitas de fã para fã, com carinho e respeito
+            por cada história.
+        </p>
+
+        <p>
+            É autor ou deseja solicitar a remoção de uma obra?
+            Entre em contato com a ADM pelo e-mail:
+        </p>
+
+        <p>
+            <a href="mailto:Foxparadisescan@gmail.com">
+                Foxparadisescan@gmail.com
+            </a>
+        </p>
+
+        <p>Agradecemos pela visita e boa leitura! 💙</p>
+
+    </footer>
+
+    <script>
+        const pesquisa = document.getElementById("pesquisa");
+        const obras = document.querySelectorAll(".obra");
+
+        pesquisa.addEventListener("input", function () {
+
+            const texto = pesquisa.value.toLowerCase();
+
+            obras.forEach(function (obra) {
+
+                const conteudo = obra.innerText.toLowerCase();
+
+                obra.style.display = conteudo.includes(texto) ? "" : "none";
+
+            });
+
+        });
+    </script>
+
+</body>
+</html>
